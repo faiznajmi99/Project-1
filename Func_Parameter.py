@@ -1,4 +1,4 @@
-# unction with parameter
+# function with parameter
 
 def greet_person(name):
     print(f"Hello, {name}!")
